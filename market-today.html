@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Today's Indian stock market data — Nifty, Sensex, top gainers, losers, and latest market news.">
+  <title>Market Today — Finance Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">FM</span>
+        <span>Finance<span class="text-primary">Master</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="market-today.html">Market Today</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="learn.html">Learn</a>
+        <a href="glossary.html">Glossary</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Market Today</h1>
+      <p>Daily snapshot of the Indian stock market — indices, movers, and breaking news</p>
+      <div style="margin-top:var(--sp-md);"><span id="market-status" class="badge badge-green">Market Open</span></div>
+    </div>
+  </header>
+
+  <!-- Major Indices -->
+  <section class="section">
+    <div class="container">
+      <div class="reveal" style="height: 600px; margin-bottom: var(--sp-2xl);">
+        <!-- TradingView Advanced Chart Widget BEGIN -->
+        <div id="tradingview_chart" style="height:100%;width:100%"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+        <script type="text/javascript">
+          new TradingView.widget({
+            "autosize": true,
+            "symbol": "BSE:SENSEX",
+            "interval": "D",
+            "timezone": "Asia/Kolkata",
+            "theme": "dark",
+            "style": "1",
+            "locale": "in",
+            "toolbar_bg": "#f1f3f6",
+            "enable_publishing": false,
+            "allow_symbol_change": true,
+            "container_id": "tradingview_chart"
+          });
+        </script>
+        <!-- TradingView Advanced Chart Widget END -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Screener Section -->
+  <section class="section" style="background:var(--clr-bg-alt);">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Top Movers & Market Screener</h2>
+        <p>Live scan of Indian equities</p>
+      </div>
+
+      <div class="reveal" style="height: 600px;">
+        <!-- TradingView Screener Widget BEGIN -->
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
+          {
+          "width": "100%",
+          "height": "100%",
+          "defaultColumn": "overview",
+          "defaultScreen": "top_gainers",
+          "market": "india",
+          "showToolbar": true,
+          "colorTheme": "dark",
+          "locale": "in"
+        }
+          </script>
+        </div>
+        <!-- TradingView Screener Widget END -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Market News -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Market News & Updates</h2>
+        <p>Latest developments affecting the Indian stock market</p>
+      </div>
+      <div class="news-grid">
+        <div class="card news-card reveal reveal-delay-1">
+          <span class="news-date">March 18, 2026 · 2:30 PM IST</span>
+          <h3>RBI Keeps Repo Rate Unchanged at 6.5% — Markets Rally</h3>
+          <p>The Reserve Bank of India maintained its benchmark lending rate, signaling confidence in economic growth. Banking and rate-sensitive stocks saw a sharp uptick in afternoon trading.</p>
+        </div>
+        <div class="card news-card reveal reveal-delay-2">
+          <span class="news-date">March 18, 2026 · 11:45 AM IST</span>
+          <h3>IT Sector Surges on Strong Dollar — Infosys, Wipro Lead</h3>
+          <p>Indian IT majors rallied as the USD/INR rate crossed ₹85, boosting export revenue expectations. Wipro gained over 4.8% to become the top gainer of the session.</p>
+        </div>
+        <div class="card news-card reveal reveal-delay-3">
+          <span class="news-date">March 18, 2026 · 9:30 AM IST</span>
+          <h3>FIIs Turn Net Buyers After 5 Sessions of Selling</h3>
+          <p>Foreign institutional investors purchased ₹2,340 crore worth of Indian equities, reversing a selling trend driven by global risk aversion. Market breadth improved significantly.</p>
+        </div>
+        <div class="card news-card reveal reveal-delay-1">
+          <span class="news-date">March 17, 2026 · 6:00 PM IST</span>
+          <h3>Tata Motors Q3 Results Beat Street Estimates</h3>
+          <p>Tata Motors reported a 22% YoY increase in consolidated net profit, driven by strong JLR sales and domestic EV demand. The stock jumped 3.1% in today's session.</p>
+        </div>
+        <div class="card news-card reveal reveal-delay-2">
+          <span class="news-date">March 17, 2026 · 4:15 PM IST</span>
+          <h3>SEBI Introduces New Circuit Breaker Rules for SME Stocks</h3>
+          <p>In a move to curb excessive volatility, SEBI has tightened circuit limits for SME-listed stocks to ±10% from the previous ±20%, effective from April 2026.</p>
+        </div>
+        <div class="card news-card reveal reveal-delay-3">
+          <span class="news-date">March 17, 2026 · 10:00 AM IST</span>
+          <h3>Adani Group Stocks Rally After Credit Rating Upgrade</h3>
+          <p>Shares of Adani Group companies surged after S&P upgraded the conglomerate's credit outlook to "stable" from "negative," citing improved governance and debt reduction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:var(--sp-sm);">
+            <span class="logo-icon">FM</span>
+            <span>Finance<span class="text-primary">Master</span></span>
+          </a>
+          <p>Your complete guide to mastering the Indian stock market. From basics to advanced strategies — learn, practice, and invest with confidence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="market-today.html">Market Today</a>
+          <a href="suggestions.html">Suggestions</a>
+          <a href="learn.html">Learning Hub</a>
+          <a href="quiz.html">Quizzes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="learn-basics.html">Stock Basics</a>
+          <a href="learn-technical.html">Technical Analysis</a>
+          <a href="learn-fundamental.html">Fundamental Analysis</a>
+          <a href="learn-strategies.html">Strategies</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="learn-tools.html">Financial Tools</a>
+          <a href="glossary.html">Glossary</a>
+          <a href="quiz.html">Test Knowledge</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Finance Master. For educational purposes only.</span>
+        <span>Not SEBI registered. Consult a financial advisor before investing.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

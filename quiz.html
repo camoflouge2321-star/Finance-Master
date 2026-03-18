@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your stock market knowledge with interactive quizzes — beginner, intermediate, and advanced levels.">
+  <title>Quiz — Finance Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">FM</span><span>Finance<span class="text-primary">Master</span></span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="market-today.html">Market Today</a><a href="suggestions.html">Suggestions</a><a href="learn.html">Learn</a><a href="glossary.html">Glossary</a><a href="quiz.html">Quiz</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Test Your Knowledge</h1>
+      <p>Interactive quizzes to reinforce your learning — choose your level and see how you score</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Level Selector -->
+      <div class="reveal" style="text-align:center;margin-bottom:var(--sp-2xl);">
+        <p class="text-muted" style="margin-bottom:var(--sp-md);">Select your difficulty level:</p>
+        <div style="display:flex;gap:var(--sp-md);justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-primary quiz-level-btn active" data-level="beginner" style="min-width:140px;">
+            🟢 Beginner
+          </button>
+          <button class="btn btn-outline quiz-level-btn" data-level="intermediate" style="min-width:140px;">
+            🟡 Intermediate
+          </button>
+          <button class="btn btn-outline quiz-level-btn" data-level="advanced" style="min-width:140px;">
+            🔴 Advanced
+          </button>
+        </div>
+      </div>
+
+      <!-- Quiz Container (JS-driven) -->
+      <div class="quiz-container reveal" id="quiz-container">
+        <!-- Quiz content rendered by main.js -->
+      </div>
+
+      <!-- Learning Resources -->
+      <div class="reveal" style="text-align:center;margin-top:var(--sp-3xl);padding-top:var(--sp-2xl);border-top:1px solid var(--clr-border);">
+        <h3 style="margin-bottom:var(--sp-md);">Want to improve your score?</h3>
+        <p class="text-muted" style="margin-bottom:var(--sp-xl);">Review the learning modules to strengthen your knowledge:</p>
+        <div style="display:flex;gap:var(--sp-md);justify-content:center;flex-wrap:wrap;">
+          <a href="learn-basics.html" class="btn btn-outline btn-sm">📈 Basics</a>
+          <a href="learn-technical.html" class="btn btn-outline btn-sm">📊 Technical</a>
+          <a href="learn-fundamental.html" class="btn btn-outline btn-sm">🏦 Fundamental</a>
+          <a href="learn-strategies.html" class="btn btn-outline btn-sm">🎯 Strategies</a>
+          <a href="learn-tools.html" class="btn btn-outline btn-sm">🛠️ Tools</a>
+          <a href="glossary.html" class="btn btn-outline btn-sm">📖 Glossary</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:var(--sp-sm);"><span class="logo-icon">FM</span><span>Finance<span class="text-primary">Master</span></span></a><p>Your complete guide to mastering the Indian stock market.</p></div>
+        <div class="footer-col"><h4>Platform</h4><a href="market-today.html">Market Today</a><a href="suggestions.html">Suggestions</a><a href="learn.html">Learning Hub</a><a href="quiz.html">Quizzes</a></div>
+        <div class="footer-col"><h4>Learn</h4><a href="learn-basics.html">Stock Basics</a><a href="learn-technical.html">Technical Analysis</a><a href="learn-fundamental.html">Fundamental Analysis</a><a href="learn-strategies.html">Strategies</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="learn-tools.html">Financial Tools</a><a href="glossary.html">Glossary</a><a href="quiz.html">Test Knowledge</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Finance Master. For educational purposes only.</span><span>Not SEBI registered. Consult a financial advisor before investing.</span></div>
+    </div>
+  </footer>
+  <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

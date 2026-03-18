@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn technical analysis — candlestick charts, RSI, MACD, Bollinger Bands, support/resistance, and chart patterns for Indian stocks.">
+  <title>Technical Analysis — Finance Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">FM</span><span>Finance<span class="text-primary">Master</span></span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="market-today.html">Market Today</a><a href="suggestions.html">Suggestions</a><a href="learn.html">Learn</a><a href="glossary.html">Glossary</a><a href="quiz.html">Quiz</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="badge badge-green" style="margin-bottom:var(--sp-sm);">Beginner–Intermediate</span>
+      <h1>Technical Analysis</h1>
+      <p>Read charts, identify trends, and time your trades with precision</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container learn-content">
+
+      <h2>What is Technical Analysis?</h2>
+      <p>Technical analysis is the study of <strong>price and volume data</strong> to forecast future market movements. Unlike fundamental analysis, it doesn't focus on a company's financials — instead, it uses historical patterns and indicators.</p>
+      <p>The core belief: <em>"Price discounts everything."</em> — all known information is already reflected in the stock price.</p>
+
+      <h2>Candlestick Charts</h2>
+      <p>Candlestick charts are the most popular chart type among traders. Each candle shows four data points for a given time period:</p>
+      <ul>
+        <li><strong>Open:</strong> The price at which trading began.</li>
+        <li><strong>High:</strong> The highest price during the period.</li>
+        <li><strong>Low:</strong> The lowest price during the period.</li>
+        <li><strong>Close:</strong> The price at which trading ended.</li>
+      </ul>
+      <p><strong>Green (bullish) candle:</strong> Close > Open — price went up.<br>
+         <strong>Red (bearish) candle:</strong> Close < Open — price went down.</p>
+
+      <div class="info-box">
+        <p><strong>💡 Pro Tip:</strong> The "body" of the candle shows the range between open and close. The "wicks" (thin lines) show the high and low. Long wicks = high volatility during the period.</p>
+      </div>
+
+      <h3>Key Candlestick Patterns</h3>
+      <ul>
+        <li><strong>Doji:</strong> Open ≈ Close — indicates market indecision. Can signal reversals.</li>
+        <li><strong>Hammer:</strong> Small body at the top, long lower wick. Bullish signal at the bottom of a downtrend.</li>
+        <li><strong>Shooting Star:</strong> Small body at the bottom, long upper wick. Bearish signal at the top of an uptrend.</li>
+        <li><strong>Engulfing Pattern:</strong> A candle that fully "engulfs" the previous one. Bullish engulfing = reversal up; bearish engulfing = reversal down.</li>
+        <li><strong>Morning Star:</strong> Three-candle bullish reversal pattern — bearish candle → small doji → bullish candle.</li>
+      </ul>
+
+      <h2>Moving Averages</h2>
+      <p>Moving averages smooth out price data to reveal trends:</p>
+      <ul>
+        <li><strong>SMA (Simple Moving Average):</strong> Average of closing prices over N periods. Common: 20, 50, 200 SMA.</li>
+        <li><strong>EMA (Exponential Moving Average):</strong> Gives more weight to recent prices — reacts faster to changes.</li>
+      </ul>
+      <p>The <strong>Golden Cross</strong> occurs when the 50-day MA crosses above the 200-day MA (bullish). The <strong>Death Cross</strong> is the opposite (bearish).</p>
+
+      <h2>RSI (Relative Strength Index)</h2>
+      <p>RSI measures momentum on a scale of 0–100 and helps identify overbought/oversold conditions.</p>
+      <ul>
+        <li><strong>RSI > 70:</strong> Overbought — the stock may be due for a pullback.</li>
+        <li><strong>RSI < 30:</strong> Oversold — the stock may be due for a bounce.</li>
+        <li><strong>RSI Divergence:</strong> When price makes new highs but RSI doesn't → weakening momentum.</li>
+      </ul>
+
+      <div class="warning-box">
+        <p><strong>⚠️ Common Mistake:</strong> Don't blindly sell when RSI is 70 or buy when it's 30. In strong trends, RSI can stay overbought/oversold for extended periods. Combine RSI with other indicators.</p>
+      </div>
+
+      <h2>MACD (Moving Average Convergence Divergence)</h2>
+      <p>MACD shows the relationship between two EMAs (typically 12 and 26 periods):</p>
+      <ul>
+        <li><strong>MACD Line:</strong> 12-EMA minus 26-EMA.</li>
+        <li><strong>Signal Line:</strong> 9-period EMA of the MACD line.</li>
+        <li><strong>Histogram:</strong> Visual difference between MACD and Signal lines.</li>
+      </ul>
+      <p><strong>Bullish signal:</strong> MACD crosses above Signal line.<br>
+         <strong>Bearish signal:</strong> MACD crosses below Signal line.</p>
+
+      <h2>Bollinger Bands</h2>
+      <p>Bollinger Bands consist of three lines:</p>
+      <ul>
+        <li><strong>Middle Band:</strong> 20-period SMA.</li>
+        <li><strong>Upper Band:</strong> Middle + 2× standard deviation.</li>
+        <li><strong>Lower Band:</strong> Middle − 2× standard deviation.</li>
+      </ul>
+      <p>When bands squeeze (narrow), a big move is coming. Price touching the upper band doesn't automatically mean "sell" — it can signal strong momentum.</p>
+
+      <h2>Support and Resistance</h2>
+      <p>These are price levels where buying or selling pressure has historically been strong:</p>
+      <ul>
+        <li><strong>Support:</strong> A price floor — buyers step in, preventing further decline.</li>
+        <li><strong>Resistance:</strong> A price ceiling — sellers step in, preventing further rise.</li>
+        <li>Once broken, support becomes resistance (and vice versa).</li>
+      </ul>
+
+      <h2>Common Chart Patterns</h2>
+      <ul>
+        <li><strong>Head & Shoulders:</strong> Bearish reversal — three peaks with the middle being the highest.</li>
+        <li><strong>Inverse Head & Shoulders:</strong> Bullish reversal pattern.</li>
+        <li><strong>Double Top:</strong> Bearish — price tests a resistance level twice and fails.</li>
+        <li><strong>Double Bottom:</strong> Bullish — price tests a support level twice and bounces.</li>
+        <li><strong>Triangle (Ascending/Descending/Symmetric):</strong> Consolidation patterns that break out.</li>
+        <li><strong>Cup and Handle:</strong> Bullish continuation — rounded bottom followed by a small pullback.</li>
+      </ul>
+
+      <div class="case-study">
+        <h4>📌 Case Study: Nifty 50 — Golden Cross (Jan 2024)</h4>
+        <p>In January 2024, Nifty's 50-day SMA crossed above its 200-day SMA. In the following 3 months, the index rallied ~8%, rewarding traders who recognized the Golden Cross pattern and entered positions early.</p>
+      </div>
+
+      <div style="margin-top:var(--sp-2xl);display:flex;gap:var(--sp-md);flex-wrap:wrap;">
+        <a href="learn-fundamental.html" class="btn btn-primary">Next: Fundamental Analysis →</a>
+        <a href="learn-basics.html" class="btn btn-outline">← Previous: Basics</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:var(--sp-sm);"><span class="logo-icon">FM</span><span>Finance<span class="text-primary">Master</span></span></a><p>Your complete guide to mastering the Indian stock market.</p></div>
+        <div class="footer-col"><h4>Platform</h4><a href="market-today.html">Market Today</a><a href="suggestions.html">Suggestions</a><a href="learn.html">Learning Hub</a><a href="quiz.html">Quizzes</a></div>
+        <div class="footer-col"><h4>Learn</h4><a href="learn-basics.html">Stock Basics</a><a href="learn-technical.html">Technical Analysis</a><a href="learn-fundamental.html">Fundamental Analysis</a><a href="learn-strategies.html">Strategies</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="learn-tools.html">Financial Tools</a><a href="glossary.html">Glossary</a><a href="quiz.html">Test Knowledge</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Finance Master. For educational purposes only.</span><span>Not SEBI registered. Consult a financial advisor before investing.</span></div>
+    </div>
+  </footer>
+  <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+  <script src="js/main.js"></script>
+</body>
+</html>

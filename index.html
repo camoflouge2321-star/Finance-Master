@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Finance Master — Your complete guide to the Indian stock market. Learn trading, get daily market updates, and master financial tools.">
+  <title>Finance Master — Indian Stock Market Learning Platform</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">FM</span>
+        <span>Finance<span class="text-primary">Master</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="market-today.html">Market Today</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="learn.html">Learn</a>
+        <a href="glossary.html">Glossary</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content container">
+      <div class="hero-badge">🚀 Your Journey to Financial Mastery Starts Here</div>
+      <h1>Master the <span class="highlight">Indian Stock Market</span></h1>
+      <p>Live market data, real-time investment suggestions, and a structured learning path — everything you need to
+        become a proficient trader and investor.</p>
+      <div class="hero-actions">
+        <a href="learn.html" class="btn btn-primary">Start Learning →</a>
+        <a href="market-today.html" class="btn btn-outline">Today's Market</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real-Time TradingView Ticker -->
+  <div class="ticker-wrap" style="padding:0; border:none; background: #000;">
+    <div class="tradingview-widget-container">
+      <div class="tradingview-widget-container__widget"></div>
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js"
+        async>
+          {
+            "symbols": [
+              { "proName": "BSE:SENSEX", "title": "SENSEX" },
+              { "proName": "BSE:RELIANCE", "title": "RELIANCE" },
+              { "proName": "BSE:HDFCBANK", "title": "HDFC BANK" },
+              { "proName": "BSE:TCS", "title": "TCS" },
+              { "proName": "BSE:INFY", "title": "INFOSYS" },
+              { "proName": "BSE:ICICIBANK", "title": "ICICI BANK" },
+              { "proName": "BSE:SBIN", "title": "SBI" }
+            ],
+              "showSymbolLogo": true,
+                "colorTheme": "dark",
+                  "isTransparent": true,
+                    "displayMode": "adaptive",
+                      "locale": "in"
+          }
+        </script>
+    </div>
+  </div>
+
+
+  <section class="section" id="market-snapshot">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Live Market Snapshot</h2>
+        <p>Real-time overview of major Indian indices</p>
+      </div>
+
+      <div class="reveal reveal-delay-1" style="max-width: 900px; margin: 0 auto;">
+        <!-- TradingView Widget BEGIN -->
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript"
+            src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
+              {
+                "colorTheme": "dark",
+                  "dateRange": "1D",
+                    "showChart": true,
+                      "locale": "in",
+                        "largeChartUrl": "",
+                          "isTransparent": true,
+                            "showSymbolLogo": true,
+                              "showFloatingTooltip": false,
+                                "width": "100%",
+                                  "height": "400",
+                                    "tabs": [
+                                      {
+                                        "title": "Indices",
+                                        "symbols": [
+                                          { "s": "TVC:NIFTY", "d": "NIFTY 50" },
+                                          { "s": "BSE:SENSEX", "d": "SENSEX" },
+                                          { "s": "TVC:BANKNIFTY", "d": "BANK NIFTY" },
+                                          { "s": "BSE:BANKEX", "d": "BSE BANKEX" }
+                                        ]
+                                      }
+                                    ]
+              }
+            </script>
+        </div>
+        <!-- TradingView Widget END -->
+      </div>
+
+      <p class="text-center text-sm text-muted" style="margin-top:var(--sp-xl);">
+        <span id="market-status" class="badge badge-green">Market Open</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Pick Section (Searchable & Automated) -->
+  <section class="section" id="featured-pick" style="background:var(--clr-bg-alt);">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Stock Analysis & Top Picks</h2>
+        <p class="section-subtitle">Search any stock for technical signals and see today's top market movers.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: var(--sp-xl);">
+        <!-- Searchable Technical Analysis Gauge -->
+        <div class="reveal"
+          style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 12px; padding: var(--sp-xl); text-align: center;">
+          <h4 style="margin-bottom: var(--sp-md);">Analyze any Stock</h4>
+          <div style="margin-bottom: var(--sp-xl); display: flex; gap: 8px; justify-content: center;">
+            <input type="text" id="symbol-search" placeholder="e.g. TCS, INFY, SBIN"
+              style="background: #000; border: 1px solid var(--border-color); color: #fff; padding: 10px 15px; border-radius: 6px; width: 100%; max-width: 250px; outline: none;">
+            <button onclick="updateGauge()"
+              style="background: var(--clr-primary); color: #fff; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: 600;">Search</button>
+          </div>
+          <div id="gauge-container" style="height: 450px;">
+            <div class="tradingview-widget-container">
+              <div class="tradingview-widget-container__widget"></div>
+              <script type="text/javascript"
+                src="https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js" async>
+                  {
+                    "interval": "1D",
+                      "width": "100%",
+                        "isTransparent": true,
+                          "height": 450,
+                            "symbol": "BSE:RELIANCE",
+                              "showIntervalTabs": true,
+                                "displayMode": "single",
+                                  "locale": "in",
+                                    "colorTheme": "dark"
+                  }
+                </script>
+            </div>
+          </div>
+        </div>
+
+        <!-- Automated Top Picks (Gainers/Losers) -->
+        <div class="reveal"
+          style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 12px; padding: var(--sp-xl);">
+          <h4 style="margin-bottom: var(--sp-md); text-align: center;">Today's Daily Picks</h4>
+          <div class="tradingview-widget-container">
+            <div class="tradingview-widget-container__widget"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-hotlists.js"
+              async>
+                {
+                  "colorTheme": "dark",
+                    "dateRange": "12M",
+                      "exchange": "BSE",
+                        "showChart": true,
+                          "locale": "in",
+                            "largeChartUrl": "",
+                              "isTransparent": true,
+                                "showSymbolLogo": true,
+                                  "showFloatingTooltip": false,
+                                    "width": "100%",
+                                      "height": "450",
+                                        "plotLineColorGrowing": "rgba(41, 191, 126, 1)",
+                                          "plotLineColorFalling": "rgba(233, 30, 99, 1)",
+                                            "gridLineColor": "rgba(42, 46, 57, 0)",
+                                              "scaleFontColor": "rgba(209, 212, 220, 1)",
+                                                "belowLineFillColorGrowing": "rgba(41, 191, 126, 0.12)",
+                                                  "belowLineFillColorFalling": "rgba(233, 30, 99, 0.12)",
+                                                    "belowLineFillColorGrowingBottom": "rgba(41, 191, 126, 0)",
+                                                      "belowLineFillColorFallingBottom": "rgba(233, 30, 99, 0)",
+                                                        "symbolActiveColor": "rgba(41, 98, 255, 0.12)"
+                }
+              </script>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function updateGauge() {
+      const input = document.getElementById('symbol-search').value.toUpperCase();
+      if (!input) return;
+
+      const symbol = input.includes(':') ? input : 'BSE:' + input;
+      const container = document.getElementById('gauge-container');
+
+      // Re-initialize widget with new symbol
+      container.innerHTML = '';
+      const widget = document.createElement('div');
+      widget.className = 'tradingview-widget-container';
+
+      const script = document.createElement('script');
+      script.type = 'text/javascript';
+      script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js';
+      script.async = true;
+      script.innerHTML = JSON.stringify({
+        "interval": "1D",
+        "width": "100%",
+        "isTransparent": true,
+        "height": 450,
+        "symbol": symbol,
+        "showIntervalTabs": true,
+        "displayMode": "single",
+        "locale": "in",
+        "colorTheme": "dark"
+      });
+
+      widget.appendChild(script);
+      container.appendChild(widget);
+    }
+  </script>
+  <div class="disclaimer reveal" style="max-width:700px;margin:var(--sp-xl) auto 0;">
+    <strong>⚠️ Disclaimer:</strong> This is for educational purposes only and does not constitute financial advice.
+    Stock market investments are subject to market risks. Please consult a SEBI-registered financial advisor before
+    making any investment decisions.
+  </div>
+  <p class="text-center reveal" style="margin-top:var(--sp-lg);"><a href="suggestions.html"
+      class="btn btn-outline btn-sm">View All Suggestions →</a></p>
+  </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>What You'll Learn</h2>
+        <p>A structured curriculum from basics to advanced strategies — become a confident market participant</p>
+      </div>
+      <div class="features-grid">
+        <div class="card feature-card reveal reveal-delay-1">
+          <div class="feature-icon">📈</div>
+          <h3>Stock Market Basics</h3>
+          <p>Understand shares, indices, IPOs, trading volumes, orders, and how the Indian stock market operates — from
+            NSE/BSE to SEBI regulations.</p>
+        </div>
+        <div class="card feature-card reveal reveal-delay-2">
+          <div class="feature-icon">📊</div>
+          <h3>Technical Analysis</h3>
+          <p>Master candlestick charts, RSI, MACD, Bollinger Bands, support/resistance levels, and chart patterns to
+            time your trades.</p>
+        </div>
+        <div class="card feature-card reveal reveal-delay-3">
+          <div class="feature-icon">🏦</div>
+          <h3>Fundamental Analysis</h3>
+          <p>Learn to evaluate companies using P/E ratio, EPS, balance sheets, cash flow statements, and economic
+            indicators.</p>
+        </div>
+        <div class="card feature-card reveal reveal-delay-1">
+          <div class="feature-icon">🎯</div>
+          <h3>Trading Strategies</h3>
+          <p>Explore day trading, swing trading, positional strategies, and long-term investing with real-world case
+            studies.</p>
+        </div>
+        <div class="card feature-card reveal reveal-delay-2">
+          <div class="feature-icon">🛠️</div>
+          <h3>Financial Tools</h3>
+          <p>Use stock screeners, portfolio trackers, SIP calculators, and brokerage comparisons to make data-driven
+            decisions.</p>
+        </div>
+        <div class="card feature-card reveal reveal-delay-3">
+          <div class="feature-icon">🏆</div>
+          <h3>Test Your Knowledge</h3>
+          <p>Take interactive quizzes at beginner, intermediate, and advanced levels — track your progress toward
+            financial mastery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Path -->
+  <section class="section" style="background:var(--clr-bg-alt);">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Your Path to Mastery</h2>
+        <p>Follow our structured roadmap from complete beginner to confident trader</p>
+      </div>
+      <div class="path-steps reveal">
+        <div class="path-step">
+          <h4>Foundations</h4>
+          <p>Learn what stocks are, how exchanges work, and open your first demat account.</p>
+        </div>
+        <div class="path-step">
+          <h4>Reading Charts</h4>
+          <p>Understand candlesticks, indicators, and price action to read market sentiment.</p>
+        </div>
+        <div class="path-step">
+          <h4>Valuations</h4>
+          <p>Analyze financial statements and ratios to find undervalued stocks.</p>
+        </div>
+        <div class="path-step">
+          <h4>Strategies</h4>
+          <p>Build and backtest trading strategies that match your risk profile.</p>
+        </div>
+        <div class="path-step">
+          <h4>Mastery</h4>
+          <p>Combine all skills, manage a portfolio, and trade with confidence.</p>
+        </div>
+      </div>
+      <p class="text-center reveal" style="margin-top:var(--sp-2xl);">
+        <a href="learn.html" class="btn btn-gold">Begin Your Journey →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:var(--sp-sm);">
+            <span class="logo-icon">FM</span>
+            <span>Finance<span class="text-primary">Master</span></span>
+          </a>
+          <p>Your complete guide to mastering the Indian stock market. From basics to advanced strategies — learn,
+            practice, and invest with confidence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="market-today.html">Market Today</a>
+          <a href="suggestions.html">Suggestions</a>
+          <a href="learn.html">Learning Hub</a>
+          <a href="quiz.html">Quizzes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="learn-basics.html">Stock Basics</a>
+          <a href="learn-technical.html">Technical Analysis</a>
+          <a href="learn-fundamental.html">Fundamental Analysis</a>
+          <a href="learn-strategies.html">Strategies</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="learn-tools.html">Financial Tools</a>
+          <a href="glossary.html">Glossary</a>
+          <a href="quiz.html">Test Knowledge</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Finance Master. For educational purposes only.</span>
+        <span>Not SEBI registered. Consult a financial advisor before investing.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
